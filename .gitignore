@@ -1,0 +1,4 @@
+# IDE & editor folders (optional—best kept in a global gitignore)
+.vscode/
+.idea/
+*.sublime-workspace
